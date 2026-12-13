@@ -1,0 +1,224 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AUREL | Pre-owned performance cars</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090a;--panel:#15171a;--silver:#c5c9ce;--text:#f3f4f5;--gold:#c2a46d}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;color-scheme:dark}
+body{background:var(--bg);color:var(--text);font:300 16px/1.6 Archivo,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}
+h1,h2,h3{font-stretch:125%;font-weight:700;line-height:1.05}h1{font-size:clamp(2.6rem,8vw,7rem)}h2{font-size:clamp(1.8rem,4vw,3.4rem);margin-bottom:28px}
+nav{position:fixed;z-index:9;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:#0f1113aa;backdrop-filter:blur(16px);border:1px solid #ffffff18;border-radius:60px}
+.logo{font-stretch:125%;font-weight:800;letter-spacing:.3em}#links{display:flex;gap:28px}#links a:hover{color:var(--gold)}
+#menu{display:none;background:none;border:0;color:inherit;font-size:1.4rem}
+section{padding:90px 5vw}.page{padding-top:80px}
+.hero{height:100svh;min-height:540px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:9vh}
+.hero .bg{position:absolute;inset:-10% 0;z-index:-2}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--bg),#0000 65%,#0009)}
+.hero h1 span{display:block;overflow:hidden}.hero h1 em{display:block;font-style:normal}.hero p{margin:18px 0 26px;max-width:46ch;color:var(--silver)}
+.btn{display:inline-block;padding:14px 28px;border-radius:40px;border:1px solid var(--gold);background:var(--gold);color:#111;font:600 .95rem Archivo,sans-serif;cursor:pointer;margin:0 8px 8px 0}
+.ghost{background:transparent;color:var(--text)}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.card{background:var(--panel);border-radius:6px 40px 6px 6px;overflow:hidden;transition:transform .2s;display:block}
+.ph{aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,#2b2e33,#0d0e10)}.card img{transition:transform .8s}.card:hover img{transform:scale(1.07)}
+.card div:last-child{padding:18px 22px}.price{color:var(--gold);font-weight:600;font-size:1.2rem}small{color:var(--silver)}
+.brands,.stats{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between}.brands a{font-size:clamp(1.3rem,3vw,2.4rem);font-stretch:125%;color:#777c83}.brands a:hover{color:var(--text)}
+.stats b{display:block;font-size:3.5rem;font-stretch:125%;color:var(--silver)}
+.form,.filters{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));max-width:900px;margin-bottom:28px}
+input,select,textarea{width:100%;padding:14px;background:var(--panel);color:var(--text);border:1px solid #ffffff20;border-radius:10px;font:inherit}textarea{grid-column:1/-1}
+.gallery{display:grid;gap:10px;grid-template-columns:2fr 1fr}.gallery .ph{cursor:zoom-in}.gallery .ph:first-child{grid-row:span 2}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:22px;margin:30px 0}dt{color:var(--silver);font-size:.85rem}dd{font-size:1.2rem}
+footer{padding:50px 5vw;border-top:1px solid #ffffff18;color:var(--silver)}
+#box{position:fixed;inset:0;z-index:20;background:#000f;display:flex;align-items:center}#box[hidden]{display:none}#box img{object-fit:contain;height:90vh;min-width:0}
+#box button{background:none;border:0;color:#fff;font-size:2rem;padding:14px;cursor:pointer}#box button:first-child{position:absolute;top:0;right:0}
+#loader{position:fixed;inset:0;z-index:30;background:var(--bg);display:grid;place-content:center;text-align:center;letter-spacing:.5em;font-size:2rem;animation:out .5s 1.4s forwards}
+#loader i{height:2px;background:var(--gold);animation:rev 1.3s ease forwards}@keyframes rev{from{width:0}to{width:100%}}@keyframes out{to{opacity:0;visibility:hidden}}
+#dot{position:fixed;width:26px;height:26px;border:1px solid var(--gold);border-radius:50%;pointer-events:none;z-index:40;left:-50px;top:0;translate:-50% -50%}
+@media(max-width:760px){#menu{display:block}#links{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;background:#111316;padding:22px;border-radius:20px}#links.open{display:flex}section{padding:60px 6vw}.gallery{grid-template-columns:1fr 1fr}.gallery .ph:first-child{grid-column:1/-1}}
+@media(hover:none){#dot{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important}}
+</style><style>
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:25;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+#bar{position:fixed;top:0;left:0;height:2px;background:var(--gold);z-index:26}
+#curtain{position:fixed;inset:0;z-index:24;background:#111316;border-bottom:2px solid var(--gold);transform:translateY(-101%);pointer-events:none}
+#curtain.go{animation:wipe .8s ease}@keyframes wipe{0%{transform:none}30%{transform:none}100%{transform:translateY(-101%)}}
+nav{transition:.3s}nav.small{padding:8px 18px;background:#08090aee}
+.card{position:relative;border:1px solid #ffffff12}.card:hover{border-color:#c2a46d88;box-shadow:0 30px 60px -30px #c2a46d55}
+.acts{position:absolute;top:12px;right:12px;display:flex;gap:8px;z-index:2}
+.acts button{background:#000a;color:#fff;border:1px solid #fff3;border-radius:30px;padding:7px 13px;cursor:pointer;font:inherit;font-size:.85rem}.acts button.on{background:var(--gold);color:#111}
+.hero .bg img{animation:zoom 7s ease-out both}@keyframes zoom{from{transform:scale(1.15)}to{transform:none}}
+#float{position:fixed;right:16px;bottom:16px;z-index:8}
+.tbl{overflow-x:auto}table{border-collapse:collapse;min-width:100%}td,th{padding:14px;border-bottom:1px solid #fff2;text-align:left}
+details{border-bottom:1px solid #fff2;padding:18px 0;max-width:800px}summary{cursor:pointer;font-size:1.15rem}
+</style></head><body>
+<div id="loader"><b>AUREL</b><i></i></div><div id="dot"></div>
+<nav><a href="#/" class="logo">AUREL</a><button id="menu" aria-label="Menu">☰</button><div id="links"><a href="#/cars">Cars</a><a href="#/sell">Sell your car</a><a href="#/emi">EMI</a><a href="#/about">About</a><a href="#/contact">Contact</a></div></nav>
+<main id="app"></main><footer></footer>
+<div id="box" hidden><button aria-label="Close">✕</button><button aria-label="Previous">‹</button><img alt=""><button aria-label="Next">›</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+// EDIT THIS FILE to manage your website.
+const SITE = { name:"AUREL", whatsapp:"910000000000", email:"owner@example.com",
+  phone:"+91 00000 00000", address:"12 Sample Road, Coimbatore (demo address)" };
+
+// To add a car: copy one { } block, change the values, give it a new id.
+// To remove: delete its block. images: your own files ("img/a.jpg") or links.
+const U = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1400&q=75`;
+const HERO = U("1503376780353-7e6692767b70");
+const CARS = [
+ {id:"porsche-911",brand:"Porsche",model:"911 Carrera S",year:2021,price:16500000,km:12500,fuel:"Petrol",gear:"Automatic",owners:1,power:"444 bhp",color:"Silver",featured:true,images:[U("1503376780353-7e6692767b70"),U("1614162692292-7ac56d7f7f1e")]},
+ {id:"bmw-m4",brand:"BMW",model:"M4 Competition",year:2022,price:13200000,km:9800,fuel:"Petrol",gear:"Automatic",owners:1,power:"503 bhp",color:"Blue",featured:true,images:[U("1555215695-3004980ad54e"),U("1607853202273-797f1c22a38e")]},
+ {id:"merc-gt",brand:"Mercedes-Benz",model:"AMG GT",year:2019,price:18500000,km:18200,fuel:"Petrol",gear:"Automatic",owners:2,power:"469 bhp",color:"Grey",featured:true,images:[U("1618843479313-40f8afb4b4d8"),U("1617531653332-bd46c24f2068")]},
+ {id:"audi-r8",brand:"Audi",model:"R8 V10",year:2018,price:17500000,km:21000,fuel:"Petrol",gear:"Automatic",owners:2,power:"532 bhp",color:"Black",images:[U("1606664515524-ed2f786a0bd6")]}
+];
+
+const FALL="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#1a1d21"/><path d="M90 330q10-60 110-75l110-75q20-12 60-12h90q55 0 120 85l110 25q30 15 25 60H90z" fill="#c5c9ce"/><g fill="#08090a" stroke="#c2a46d" stroke-width="10"><circle cx="220" cy="340" r="48"/><circle cx="590" cy="340" r="48"/></g></svg>');
+// brand|model|wiki page|year|price|km|fuel|gear|owners|power|colour
+`Maruti Suzuki|Swift|Suzuki Swift|2021|625000|28000|Petrol|Manual|1|89 bhp|Red
+Maruti Suzuki|Baleno|Suzuki Baleno (2015)|2022|745000|19000|Petrol|Automatic|1|89 bhp|Blue
+Maruti Suzuki|Brezza|Suzuki Brezza|2022|985000|24000|Petrol|Manual|1|102 bhp|White
+Hyundai|Creta|Hyundai Creta|2021|1325000|34000|Diesel|Automatic|1|113 bhp|White
+Hyundai|i20|Hyundai i20|2020|690000|31000|Petrol|Manual|1|82 bhp|Grey
+Hyundai|Verna|Hyundai Accent|2019|815000|46000|Diesel|Manual|2|113 bhp|Silver
+Tata|Nexon|Tata Nexon|2022|940000|22000|Petrol|Manual|1|118 bhp|Blue
+Tata|Harrier|Tata Harrier|2021|1475000|38000|Diesel|Automatic|1|168 bhp|Black
+Mahindra|Thar|Mahindra Thar|2022|1390000|17000|Diesel|Manual|1|130 bhp|Red
+Mahindra|XUV700|Mahindra XUV700|2023|2050000|15000|Diesel|Automatic|1|182 bhp|White
+Honda|City|Honda City|2020|1050000|36000|Petrol|Automatic|1|119 bhp|Silver
+Toyota|Innova Crysta|Toyota Innova|2019|1760000|68000|Diesel|Manual|2|148 bhp|Grey
+Toyota|Fortuner|Toyota Fortuner|2020|3150000|52000|Diesel|Automatic|1|201 bhp|White
+Kia|Seltos|Kia Seltos|2021|1280000|29000|Petrol|Automatic|1|138 bhp|Black
+MG|Hector|Baojun 530|2020|1210000|41000|Petrol|Manual|2|141 bhp|White
+Skoda|Slavia|Škoda Slavia|2022|1290000|18000|Petrol|Automatic|1|114 bhp|Blue
+Volkswagen|Virtus|Volkswagen Virtus|2023|1420000|11000|Petrol|Automatic|1|148 bhp|Yellow
+BMW|3 Series|BMW 3 Series (G20)|2020|3450000|33000|Diesel|Automatic|1|188 bhp|Black
+Mercedes-Benz|C-Class|Mercedes-Benz C-Class|2019|3200000|39000|Diesel|Automatic|2|192 bhp|Silver
+Audi|A4|Audi A4|2021|3350000|21000|Petrol|Automatic|1|188 bhp|Grey`.split("\n").forEach((line,i)=>{
+ const [brand,model,wiki,year,price,km,fuel,gear,owners,power,color]=line.split("|");
+ CARS.push({id:"car-"+i,brand,model,wiki,year:+year,price:+price,km:+km,fuel,gear,owners:+owners,power,color,images:[FALL]});
+});
+const WIKI={"porsche-911":"Porsche 911","bmw-m4":"BMW M4","merc-gt":"Mercedes-AMG GT","audi-r8":"Audi R8"};
+CARS.forEach(c=>{c.wiki=c.wiki||WIKI[c.id];c.images=[FALL]});
+</script>
+<script>
+const $=(s,e=document)=>e.querySelector(s), $$=(s,e=document)=>[...e.querySelectorAll(s)];
+const inr=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+const calm=matchMedia("(prefers-reduced-motion: reduce)").matches, G=window.gsap&&!calm;
+const wa=t=>`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(t)}`;
+const pic=(src,alt)=>`<div class="ph"><img src="${src}" alt="${alt}" loading="lazy" onerror="this.onerror=null;this.src=FALL"></div>`;
+const name=c=>`${c.year} ${c.brand} ${c.model}`;
+const card=c=>`<a class="card" href="#/car/${c.id}">${pic(c.images[0],name(c))}<div><h3>${name(c)}</h3><small>${c.km.toLocaleString("en-IN")} km, ${c.fuel}, ${c.gear}</small><p class="price">${inr(c.price)}</p></div></a>`;
+const grid=l=>`<div class="grid">${l.map(card).join("")||"<p>No cars match. Clear a filter to see more.</p>"}</div>`;
+const field=(n,p,t="text",r="required")=>`<input name="${n}" placeholder="${p}" aria-label="${p}" type="${t}" ${r}>`;
+const form=(title,fields,btn)=>`<form class="form" data-title="${title}">${fields}<textarea name="Message" rows="4" placeholder="Message"></textarea><div><button class="btn" value="wa">${btn} on WhatsApp</button><button class="btn ghost" value="mail">${btn} by email</button></div></form>`;
+const enquiry=(t="Customer enquiry")=>form(t,field("Name","Your name")+field("Phone","Phone number","tel"),"Send");
+const emi=p=>`<div class="form" id="emi"><label>Loan amount (₹)<input id="p" type="number" value="${Math.round(p*.8)}"></label><label>Interest (% a year)<input id="r" type="number" step=".1" value="9.5"></label><label>Months<input id="n" type="number" value="60"></label></div><h3 id="out" aria-live="polite"></h3><small>Estimate only. Your lender sets the final terms.</small>`;
+
+const pages={
+ "":()=>`<section class="hero"><div class="bg"><img src="${HERO}" alt="Sports car" onerror="this.onerror=null;this.src=FALL"></div><h1><span><em>Driven before.</em></span><span><em>Desired still.</em></span></h1><p>Pre-owned performance and luxury cars, presented with every detail up front.</p><div><a class="btn" href="#/cars">Browse cars</a><a class="btn ghost" href="#/sell">Sell your car</a></div></section>
+ <section><h2>Featured cars</h2>${grid(CARS.filter(c=>c.featured))}</section>
+ <section class="brands">${[...new Set(CARS.map(c=>c.brand))].map(b=>`<a href="#/cars/${b}">${b}</a>`).join("")}</section>
+ <section><h2>Latest arrivals</h2>${grid([...CARS].sort((a,b)=>b.year-a.year).slice(0,3))}</section>
+ <section class="stats"><p><b data-n="${CARS.length}">0</b>cars in stock</p><p><b data-n="${new Set(CARS.map(c=>c.brand)).size}">0</b>marques</p><p><b data-n="${Math.max(...CARS.map(c=>c.year))}">0</b>newest model year</p></section>`,
+ cars:b=>`<section class="page"><h2>Find your car</h2><div class="filters"><input id="q" placeholder="Search model" aria-label="Search model"><select id="b" aria-label="Brand"><option value="">All brands</option>${[...new Set(CARS.map(c=>c.brand))].map(x=>`<option ${x===b?"selected":""}>${x}</option>`).join("")}</select><select id="f" aria-label="Fuel"><option value="">Any fuel</option>${[...new Set(CARS.map(c=>c.fuel))].map(x=>`<option>${x}</option>`).join("")}</select><input id="max" type="number" placeholder="Max price (₹)" aria-label="Maximum price"><select id="s" aria-label="Sort"><option value="new">Newest first</option><option value="low">Price: low to high</option><option value="km">Lowest km</option></select></div><div id="res"></div></section>`,
+ car:id=>{const c=CARS.find(x=>x.id===id);if(!c)return `<section class="page"><h2>Car not found</h2><a class="btn" href="#/cars">Browse cars</a></section>`;
+  const sim=CARS.filter(x=>x!==c).sort((a,z)=>(z.brand===c.brand)-(a.brand===c.brand)||Math.abs(a.price-c.price)-Math.abs(z.price-c.price)).slice(0,3);
+  return `<section class="page"><h2>${name(c)}</h2><div class="gallery">${c.images.map(i=>pic(i,name(c))).join("")}</div><dl>${Object.entries({Year:c.year,Kilometres:c.km.toLocaleString("en-IN"),Fuel:c.fuel,Gearbox:c.gear,Power:c.power,Owners:c.owners,Colour:c.color}).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl><p class="price">${inr(c.price)}</p><a class="btn" target="_blank" href="${wa("I'm interested in the "+name(c))}">Enquire on WhatsApp</a></section><section><h2>Monthly payment</h2>${emi(c.price)}</section><section><h2>Ask about this car</h2>${enquiry("Enquiry: "+name(c))}</section><section><h2>Similar cars</h2>${grid(sim)}</section>`},
+ sell:()=>`<section class="page"><h2>Sell your car</h2><p>Send the details, then attach photos in the chat or email that opens.</p><br>${form("Sell my car",field("Name","Your name")+field("Phone","Phone number","tel")+field("Car","Brand and model")+field("Year","Year","number")+field("Kilometres","Kilometres driven","number")+field("Expected price","Expected price (₹)","number",""),"Send")}</section>`,
+ emi:()=>`<section class="page"><h2>EMI calculator</h2>${emi(5000000)}</section>`,
+ about:()=>`<section class="page"><h2>About ${SITE.name}</h2><p style="max-width:60ch">We buy and sell pre-owned luxury and performance cars. Ask us for service history, ownership papers and a viewing before you decide.</p></section>`,
+ contact:()=>`<section class="page"><h2>Contact us</h2><p>${SITE.address}<br><a href="tel:${SITE.phone.replace(/ /g,"")}">${SITE.phone}</a><br><a href="mailto:${SITE.email}">${SITE.email}</a></p><br>${enquiry()}</section>`
+};
+
+function calc(){if(!$("#emi"))return;const P=+$("#p").value,r=+$("#r").value/1200,n=+$("#n").value;
+ $("#out").textContent=P>0&&n>0&&r>=0?inr(r?P*r*(1+r)**n/((1+r)**n-1):P/n)+" a month":"Enter a loan amount and months.";}
+function filter(){if(!$("#res"))return;const q=$("#q").value.toLowerCase(),b=$("#b").value,f=$("#f").value,m=+$("#max").value,s=$("#s").value;
+ $("#res").innerHTML=grid(CARS.filter(c=>name(c).toLowerCase().includes(q)&&(!b||c.brand===b)&&(!f||c.fuel===f)&&(!m||c.price<=m)).sort((x,y)=>s==="low"?x.price-y.price:s==="km"?x.km-y.km:y.year-x.year));fx($("#res"));}
+function fx(root){
+ if(matchMedia("(hover:hover)").matches&&!calm){
+  $$(".card",root).forEach(el=>{el.onmousemove=e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(900px) rotateY(${x*7}deg) rotateX(${-y*7}deg)`};el.onmouseleave=()=>el.style.transform=""});
+  $$(".btn",root).forEach(el=>{el.onmousemove=e=>{const r=el.getBoundingClientRect();el.style.translate=`${(e.clientX-r.left-r.width/2)*.2}px ${(e.clientY-r.top-r.height/2)*.3}px`};el.onmouseleave=()=>el.style.translate=""});
+ }
+}
+function route(){
+ const [,p="",a]=location.hash.split("/"),app=$("#app");
+ if(window.ScrollTrigger)ScrollTrigger.getAll().forEach(t=>t.kill());
+ app.innerHTML=(pages[p]||pages[""])(a&&decodeURIComponent(a));$("#links").classList.remove("open");scrollTo({top:0,behavior:"instant"});
+ filter();calc();fx(app);
+ $$("[data-n]").forEach(el=>{if(!G)return el.textContent=el.dataset.n;const o={v:0};gsap.to(o,{v:+el.dataset.n,duration:1.6,scrollTrigger:el,onUpdate:()=>el.textContent=Math.round(o.v)})});
+ if(!G)return;gsap.registerPlugin(ScrollTrigger);
+ gsap.fromTo(app,{opacity:0},{opacity:1,duration:.5});
+ if($(".hero")){gsap.from(".hero em",{yPercent:110,duration:1.1,stagger:.15,delay:.3,ease:"power4.out"});gsap.to(".hero .bg",{yPercent:8,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:true}})}
+ $$("h2",app).forEach(el=>gsap.from(el,{y:40,opacity:0,duration:.8,scrollTrigger:{trigger:el,start:"top 90%"}}));
+ $$(".card .ph",app).forEach(el=>gsap.from(el,{clipPath:"inset(0 100% 0 0)",duration:1,ease:"power3.inOut",scrollTrigger:{trigger:el,start:"top 92%"}}));
+}
+let shots=[],at=0;const box=$("#box"),show=i=>{at=(i+shots.length)%shots.length;$("img",box).src=shots[at]};
+addEventListener("click",e=>{const g=e.target.closest(".gallery .ph");if(g){shots=$$(".gallery img").map(i=>i.src);show(shots.indexOf($("img",g).src));box.hidden=false}});
+const [close,prev,next]=$$("button",box);close.onclick=()=>box.hidden=true;prev.onclick=()=>show(at-1);next.onclick=()=>show(at+1);
+addEventListener("keydown",e=>{if(box.hidden)return;if(e.key==="Escape")box.hidden=true;if(e.key==="ArrowLeft")show(at-1);if(e.key==="ArrowRight")show(at+1)});
+addEventListener("input",()=>{calc()});addEventListener("input",e=>{if(e.target.closest(".filters"))filter()});
+addEventListener("submit",e=>{e.preventDefault();const t=e.target.dataset.title,body=t+"\n"+[...new FormData(e.target)].filter(x=>x[1]).map(x=>x.join(": ")).join("\n");
+ if(e.submitter&&e.submitter.value==="mail")location.href=`mailto:${SITE.email}?subject=${encodeURIComponent(t)}&body=${encodeURIComponent(body)}`;else open(wa(body),"_blank")});
+addEventListener("pointermove",e=>{const d=$("#dot");d.style.left=e.clientX+"px";d.style.top=e.clientY+"px"});
+$("#menu").onclick=()=>$("#links").classList.toggle("open");
+$("footer").textContent=`${SITE.name} · ${SITE.phone} · ${SITE.address}`;
+addEventListener("hashchange",route);route();
+</script><div id="bar"></div><div id="curtain"></div><a id="float" class="btn" target="_blank">WhatsApp us</a>
+<script>
+const load=k=>{try{return JSON.parse(localStorage.getItem(k))||[]}catch{return[]}};
+const store={saved:load("saved"),compare:load("compare")};
+const keep=k=>{try{localStorage.setItem(k,JSON.stringify(store[k]))}catch{}};
+const pick=k=>CARS.filter(c=>store[k].includes(c.id));
+pages.saved=()=>`<section class="page"><h2>Saved cars</h2>${pick("saved").length?grid(pick("saved")):"<p>Nothing saved yet. Tap Save on any car.</p>"}</section>`;
+pages.compare=()=>{const l=pick("compare");return `<section class="page"><h2>Compare cars</h2>${l.length?`<div class="tbl"><table><tr><th></th>${l.map(c=>`<th><a href="#/car/${c.id}">${name(c)}</a></th>`).join("")}</tr>${[["Price",c=>inr(c.price)],["Kilometres",c=>c.km.toLocaleString("en-IN")],["Year",c=>c.year],["Power",c=>c.power],["Fuel",c=>c.fuel],["Gearbox",c=>c.gear],["Owners",c=>c.owners],["Colour",c=>c.color]].map(([t,f])=>`<tr><td>${t}</td>${l.map(c=>`<td>${f(c)}</td>`).join("")}</tr>`).join("")}</table></div><br><button class="btn ghost" id="clear">Clear comparison</button>`:"<p>Tap Compare on up to three cars.</p>"}</section>`};
+const faq=[["Can I inspect the car before buying?","Yes. Message us to fix a viewing and test drive."],["What documents should I check?","Registration certificate, insurance, service history, pollution certificate and any loan closure letter."],["Can I sell or exchange my car?","Use the Sell your car page and mention if you want an exchange."]];
+function decorate(){
+ document.querySelectorAll("a.card:not([data-d])").forEach(a=>{a.dataset.d=1;const id=a.getAttribute("href").split("/").pop();
+  a.insertAdjacentHTML("afterbegin",`<span class="acts">${["saved","compare"].map(k=>`<button data-k="${k}" data-id="${id}" class="${store[k].includes(id)?"on":""}">${k==="saved"?"Save":"Compare"}</button>`).join("")}</span>`)});
+}
+new MutationObserver(decorate).observe($("#app"),{childList:true,subtree:true});
+addEventListener("click",e=>{
+ const b=e.target.closest("[data-k]");
+ if(b){e.preventDefault();const k=b.dataset.k,id=b.dataset.id,l=store[k],i=l.indexOf(id);
+  if(i>-1)l.splice(i,1);else{if(k==="compare"&&l.length>=3)l.shift();l.push(id)}
+  keep(k);document.querySelectorAll("[data-k]").forEach(x=>x.classList.toggle("on",store[x.dataset.k].includes(x.dataset.id)));
+  if(location.hash==="#/saved")route()}
+ if(e.target.id==="clear"){store.compare=[];keep("compare");route()}
+});
+function extras(){
+ if(!location.hash.split("/")[1])$("#app").insertAdjacentHTML("beforeend",`<section><h2>Questions buyers ask</h2>${faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("")}</section>`);
+ decorate();
+}
+addEventListener("hashchange",()=>{const c=$("#curtain");c.classList.remove("go");void c.offsetWidth;c.classList.add("go");extras();window.ScrollTrigger&&ScrollTrigger.refresh()});
+$("#links").insertAdjacentHTML("beforeend",'<a href="#/saved">Saved</a><a href="#/compare">Compare</a>');
+$("#links").addEventListener("click",()=>$("#links").classList.remove("open"));
+$("#float").href=wa("Hi, I have a question about your cars");
+addEventListener("scroll",()=>{const h=document.documentElement.scrollHeight-innerHeight;$("#bar").style.width=(h>0?scrollY/h*100:0)+"%";$("nav").classList.toggle("small",scrollY>60)});
+route();extras();
+</script>
+<script>
+// Demo photos load from Wikipedia. For the real site, set images:["img/a.jpg"] and remove this block.
+CARS.filter(c=>c.wiki).forEach(async c=>{try{
+ const d=await (await fetch("https://en.wikipedia.org/api/rest_v1/page/media-list/"+encodeURIComponent(c.wiki.replace(/ /g,"_")))).json();
+ const p=d.items.filter(x=>x.type==="image"&&x.srcset&&/\.jpe?g$/i.test(x.title)).slice(0,5).map(x=>"https:"+x.srcset[x.srcset.length-1].src);
+ if(!p.length)return;c.images=p;
+ if(location.hash==="#/car/"+c.id){route();extras()}
+ else document.querySelectorAll(`img[alt="${name(c)}"]`).forEach(i=>i.src=p[0]);
+}catch(e){}});
+const extraHome=()=>{if(location.hash.split("/")[1])return;$("#app").insertAdjacentHTML("beforeend",`<section><h2>Why buy from us</h2><div class="stats">${[["Inspected","Engine, body and electricals checked before listing."],["Clear papers","Ownership and insurance documents shown up front."],["Finance help","We guide you through loan options."],["Exchange","Trade in your current car."]].map(([a,b])=>`<div style="max-width:220px"><h3>${a}</h3><p>${b}</p></div>`).join("")}</div></section><section><h2>Buyer stories (sample)</h2><div class="grid">${["The papers were explained clearly and the car matched the listing.","Booked a test drive on WhatsApp and finished in one visit.","Exchanging my old hatchback was simple."].map((t,i)=>`<div class="card" style="padding:28px"><p>“${t}”</p><small>Sample customer ${i+1}</small></div>`).join("")}</div></section>`)};
+addEventListener("hashchange",extraHome);extraHome();
+$("footer").insertAdjacentHTML("beforeend","<br><small>Demo listings. Car photos: Wikimedia Commons contributors.</small>");
+</script>
+<script>
+// Main photo for every car in one request, with a status note if photos are blocked.
+(async()=>{try{
+ const u="https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=1280&pilimit=50&titles="+encodeURIComponent(CARS.map(c=>c.wiki).join("|"));
+ const q=(await (await fetch(u)).json()).query, move={};
+ [...(q.normalized||[]),...(q.redirects||[])].forEach(x=>move[x.from]=x.to);
+ CARS.forEach(c=>{let t=c.wiki;for(let i=0;i<3&&move[t];i++)t=move[t];
+  const p=Object.values(q.pages).find(x=>x.title===t);if(!p||!p.thumbnail)return;
+  const s=p.thumbnail.source;c.images=[s,...c.images.filter(x=>x!==FALL&&x!==s)];
+  document.querySelectorAll(`img[alt="${name(c)}"]`).forEach((i,n)=>{if(!n||!i.closest(".gallery"))i.src=s})});
+ const h=document.querySelector(".hero .bg img");if(h&&h.src.startsWith("data:"))h.src=CARS[0].images[0];
+}catch(e){document.body.insertAdjacentHTML("beforeend",'<p style="position:fixed;left:12px;bottom:12px;z-index:50;background:#15171a;padding:10px 14px;border-radius:8px">Photos are blocked here. Open this file in Chrome with internet on.</p>')}})();
+</script>
+</body></html>
